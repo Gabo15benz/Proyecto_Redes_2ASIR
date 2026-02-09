@@ -1,0 +1,69 @@
+body {
+    color: #000000;
+}
+.btn-fijo {
+    position: fixed;
+    top: 20px;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: bold;
+    z-index: 999;
+}
+
+.izquierda {
+    left: 20px;
+    background-color: #c4c4c4;
+    color: white;
+}
+
+.derecha {
+    right: 20px;
+    background-color: #c4c4c4;
+    color: white;
+}
+main {
+    position: relative;
+    color: rgb(0, 0, 0);
+    z-index: 1;
+    
+}
+
+/* Fondo */
+main::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image: url(../imagenes/fondo_light.jpg);
+    filter: brightness(0.7);
+    background-size: cover;
+    background-position: center;
+    z-index: -1;
+    transition: all 0.3s ease;
+}
+main:hover::before {
+    filter: brightness(0.9);
+}
+nav {
+    background-color: #dbdbdb;
+    margin: 2px #fff;
+}
+header{
+    color: #070707;
+    padding: 20px;
+    text-align: center;
+}
+
+footer {
+    background-color: #d3d3d3;
+    color: #070707;
+}
+
+.nav_enlace {
+    color: rgb(0, 0, 0);
+}
+
+.nav_enlace:hover {
+    background-color: #d4d1d1;
+}

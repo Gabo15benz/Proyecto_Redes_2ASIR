@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zona privada</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <button id="modoOscuroBtn" class="btn-fijo izquierda">🌙 Modo oscuro</button>
+    <button class="btn-fijo derecha"><a href="../Other_pages/login.html">Login</a></button>
+
+    <script src="../js/modoOscuro.js"></script>
+    <nav>
+
+        <a href="../index.html" class="nav_enlace">Inicio</a>
+        <a href="Ligas.html" class="nav_enlace">Ligas</a>
+        <a href="Beneficios.html" class="nav_enlace">Beneficios</a>
+    </nav>
+    <main>
+        <h1>Zona experimental 🔒</h1>
+        <p id="usuario"></p>
+
+        <button id="logout">Cerrar sesión</button>
+
+        <script>
+            const usuario = JSON.parse(localStorage.getItem("usuario"));
+
+            if (!usuario) {
+                window.location.href = "login.html";
+            } else {
+                document.getElementById("usuario").textContent =
+                    `Bienvenido ${usuario.nombre}`;
+            }
+
+            document.getElementById("logout").addEventListener("click", () => {
+                localStorage.removeItem("usuario");
+                window.location.href = "login.html";
+            });
+        </script>
+    </main>
+    <footer>
+        <p> ©2025 Programacion Web - Todos los derechos reservados a Gabriel Sair Paniagua Antelo - Escuela CES</p>
+    </footer>
+</body>
+</html>

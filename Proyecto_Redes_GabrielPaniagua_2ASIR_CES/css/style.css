@@ -1,0 +1,298 @@
+body{
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+    -webkit-text-stroke: 1px solid black;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+nav{
+    background-color: rgb(15, 15, 24);
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+}
+.nav_enlace{
+    display: flexbox;
+    text-align: center;
+    color: #f4f4f4;
+    padding: 10px 30px;
+    text-decoration: none;
+    border-radius: 50px;
+}
+.nav_enlace:hover{
+     background-color: rgb(39, 39, 39); }
+
+.btn-fijo {
+    position: fixed;
+    top: 20px;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: bold;
+    z-index: 999;
+}
+
+.izquierda {
+    left: 20px;
+    background-color: #222;
+    color: white;
+}
+
+.derecha {
+    right: 20px;
+    background-color: #222;
+    color: white;
+}
+main {
+    position: relative;
+    color: white;
+    z-index: 1;
+}
+
+/* Fondo */
+main::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image: url("../imagenes/fondo_basquet.jpg");
+    background-size: cover;
+    background-position: center;
+    z-index: -1;
+    transition: all 0.3s ease;
+}
+main:hover::before {
+    filter: brightness(0.5);
+}
+
+header{
+    color: #f4f4f4;
+    padding: 20px;
+    text-align: center;
+}
+h1{
+    font-size: 40px;
+}
+h2{
+    font-size: 25px;
+    margin-top: 10px;
+}
+.content{
+    padding: 50px;
+    padding-left: 300px;
+    padding-right: 300px;
+    flex: 1;
+}
+.content p{
+    margin: 15px 0;
+}
+ul{
+    list-style-type: none;
+}
+ul li{
+    margin: 10px;
+    color: green;
+    text-decoration: none;
+}
+ul li:hover{
+    text-decoration: underline;
+}
+.Gallery{
+    padding: 20px;
+}
+.Gallery h3{
+    text-align: center;
+    margin-bottom: 20px;
+}
+.imagen_grid{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+.imagen_block{
+    text-align: center;
+    flex-basis: 30%;
+    margin-bottom: 20px;
+}
+.imagen_block img{
+    width: 400px;
+    height: 300px;
+    margin-bottom: 10px;
+}
+.form_subtitle{
+    text-align: center;
+    margin-top: 50px;
+}
+.p_form{
+    text-align: center;
+}
+
+.registro{
+    margin: 50px;
+    display: flex;
+    justify-content: center; /* Centrado horizontal */
+    height: 100vh;
+}
+
+
+/* Formulario */
+#registroForm {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* Inputs */
+#registroForm input {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+    width: 100%;
+    box-sizing: border-box;
+    transition: border-color 0.3s;
+}
+
+#registroForm input:focus {
+    border-color: #007bff;
+    outline: none;
+}
+
+/* Botón */
+.form_bottom {
+    background: #007bff;
+    color: #fff;
+    border: none;
+    padding: 12px;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.form_bottom:hover {
+    background: #0056b3;
+}
+
+/* CONTENEDOR DEL FORM (SIN FONDO) */
+.registro {
+    max-width: 400px;
+    margin: 40px auto;
+    padding: 20px;
+    text-align: center;
+}
+
+/* TÍTULO */
+.form_subtitle {
+    text-align: center;
+    font-size: 28px;
+    margin-top: 40px;
+    color: #fff;
+}
+
+/* INPUTS */
+.registro input {
+    width: 100%;
+    padding: 12px;
+    margin: 12px 0;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 16px;
+    outline: none;
+    background-color: #fff;
+}
+
+/* INPUT FOCUS */
+.registro input:focus {
+    border-color: #00b4ff;
+    box-shadow: 0 0 5px rgba(0, 180, 255, 0.6);
+}
+
+/* BOTÓN */
+.form_bottom {
+    width: 100%;
+    padding: 12px;
+    margin-top: 15px;
+    background-color: #00b4ff;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    font-size: 18px;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+/* HOVER BOTÓN */
+.form_bottom:hover {
+    background-color: #008fd1;
+    transform: translateY(-2px);
+}
+
+/* TEXTO */
+.registro p {
+    margin-top: 15px;
+    font-size: 14px;
+    color: #fff;
+}
+
+/* LINK */
+.registro a {
+    color: #00b4ff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.registro a:hover {
+    text-decoration: underline;
+}
+
+
+/* Mensaje */
+#mensaje {
+    margin-top: 15px;
+    font-size: 14px;
+    color: #d9534f;
+}
+
+.liga {
+    display: flex;
+    align-items: center;       /* misma altura vertical */
+    justify-content: space-between;
+    gap: 40px;
+    margin: 40px 0;
+}
+
+.liga-texto {
+    flex: 1;                   /* ocupa el espacio disponible */
+}
+
+.liga-imagen {
+    flex: 1;
+    text-align: center;
+}
+
+.liga-imagen img {
+    max-width: 100%;
+    width: 350px;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+}
+
+.liga:nth-of-type(even) {
+    flex-direction: row-reverse;
+}
+
+
+footer{
+    background-color: rgba(2, 2, 2, 0.89);
+    color: white;
+    text-align: center;
+    padding: 10px 0;
+    width: 100%;
+    bottom: 0;
+
+}
